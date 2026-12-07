@@ -266,7 +266,7 @@ Contributions are welcome! Please feel free to submit a Pull Request for improve
 
 - **Issues**: [GitHub Issues](https://github.com/your-username/griptape-nodes-library-decart/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/your-username/griptape-nodes-library-decart/discussions)
-- **Griptape Community**: [Griptape Discord](https://discord.gg/griptape)
+- **Griptape Community**: [Griptape Discord](https://discord.com/invite/rpWWNmgGv9)
 
 ## 🔗 Related Projects
 
